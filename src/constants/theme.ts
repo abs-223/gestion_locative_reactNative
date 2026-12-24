@@ -6,7 +6,12 @@
 import '@/global.css';
 
 import { Platform } from 'react-native';
-
+export const  produits = [
+  { id: 1, name: 'Iphone 18', price: 100 },
+  { id: 2, name: 'Samsung S23', price: 200 },
+  { id: 3, name: 'Google Pixel 8', price: 300 },
+  { id: 4, name: 'OnePlus 12', price: 400 },
+];
 export const Colors = {
   light: {
     text: '#000000',
